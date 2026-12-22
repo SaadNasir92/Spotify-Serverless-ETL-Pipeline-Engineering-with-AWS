@@ -1,6 +1,6 @@
 # Spotify Serverless ETL Pipeline
 
-Welcome to the Spotify Serverless ETL Pipeline project! This project demonstrates the creation of a fully serverless data pipeline using AWS services and Python to process Spotify's top 50 playlists data. It showcases data engineering skills, efficient architecture design, and future scalability potential for data analytics or AI model training.
+Welcome to the Spotify Serverless ETL Pipeline project! This project demonstrates the creation of a fully serverless data pipeline using AWS services and Python to process Spotify's Today's Top Hits playlist. It showcases data engineering skills, efficient architecture design, and future scalability potential for data analytics or AI model training.
 
 [View Detailed Project Demo Video](https://saadnasir92.github.io/Spotify-Serverless-ETL-Pipeline-Engineering-with-AWS/)
 
@@ -15,7 +15,7 @@ Welcome to the Spotify Serverless ETL Pipeline project! This project demonstrate
 
 ## Project Overview
 
-The Spotify Serverless ETL Pipeline is designed to automate the extraction, transformation, and analysis of data from Spotify's top 50 playlists. By leveraging AWS services such as Lambda, S3, Glue, and Athena, the pipeline efficiently processes and organizes music data, providing immediate insights without manual intervention.
+The Spotify Serverless ETL Pipeline is designed to automate the extraction, transformation, and analysis of data from Spotify's Today's Top Hits playlist. By leveraging AWS services such as Lambda, S3, Glue, and Athena, the pipeline efficiently processes and organizes music data, providing immediate insights without manual intervention.
 
 ### Key Features
 
@@ -28,7 +28,7 @@ The Spotify Serverless ETL Pipeline is designed to automate the extraction, tran
 
 The pipeline architecture is built entirely on AWS, leveraging its serverless offerings to create a scalable and efficient ETL process. Below is a high-level overview of the architecture:
 
-- **Data Extraction**: AWS Lambda functions, triggered by CloudWatch Events, pull data from Spotify's API, capturing details about the top 50 playlists, including songs, albums, and artists.
+- **Data Extraction**: AWS Lambda functions, triggered by CloudWatch Events, pull data from Spotify's API, capturing details about the Today's Top Hits playlist, including songs, albums, and artists.
 - **Data Transformation**: Python scripts within the Lambda environment transform the extracted data, preparing it for storage.
 - **Data Storage**: Transformed data is stored in Amazon S3 as CSV files, acting as the central data repository.
 - **Data Cataloging**: AWS Glue Crawlers automatically catalog the stored data, creating a schema for querying.
@@ -40,9 +40,9 @@ The pipeline architecture is built entirely on AWS, leveraging its serverless of
 
 ## Data Processing and Storage
 
-The pipeline's data processing logic ensures accurate and efficient handling of Spotify's top 50 playlists data:
+The pipeline's data processing logic ensures accurate and efficient handling of Spotify's Today's Top Hits playlist data:
 
-- **Data Extraction**: The pipeline automatically extracts the top 50 playlists daily using AWS Lambda, capturing relevant metadata for songs, albums, and artists.
+- **Data Extraction**: The pipeline automatically extracts the Today's Top Hits playlist daily using AWS Lambda, capturing relevant metadata for songs, albums, and artists.
 - **Data Transformation**: Python scripts transform the extracted data, cleaning and structuring it for analysis.
 - **Data Storage**: Transformed data is stored in Amazon S3 as CSV files, providing a centralized and scalable data repository.
 
@@ -75,4 +75,4 @@ Here are some screenshots demonstrating the key components of the project:
 ![Data Insights with Athena](docs/images/athenaanalysis.png)
 ![Athena sample query](docs/images/athenasamplequery.png)
 
-*Figure 3: Querying top 3 artists ranked by appearances in the Spotify Daily Top 50 Playlist with Amazon Athena for fast and actionable insights.*
+*Figure 3: Querying top 3 artists ranked by appearances in the Today's Top Hits playlist with Amazon Athena for fast and actionable insights.*
